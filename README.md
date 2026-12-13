@@ -79,7 +79,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/github/stars/NikhilSharma181104?style=for-the-badge&label=Total%20Stars&color=b3121f&labelColor=0b0b0f" alt="Total stars"/>
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FNikhilSharma181104&query=%24.public_repos&label=Repositories&style=for-the-badge&color=111116&labelColor=0b0b0f" alt="Public repositories"/>
+  <img src="https://custom-icon-badges.demolab.com/badge/dynamic/json?logo=graph&logoColor=fff&color=111116&labelColor=0b0b0f&style=for-the-badge&label=Contributions&query=%24.totalContributions&url=https%3A%2F%2Fstreak-stats.demolab.com%2F%3Fuser%3DNikhilSharma181104%26type%3Djson" alt="Total contributions"/>
   <img src="https://img.shields.io/github/followers/NikhilSharma181104?style=for-the-badge&label=Followers&color=111116&labelColor=0b0b0f" alt="Followers"/>
 </p>
 
