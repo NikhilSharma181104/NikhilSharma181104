@@ -93,16 +93,12 @@
 
 <p align="center">
   <img src="metrics.languages.svg" alt="Most used languages" width="49%"/>
-  <img src="metrics.lines.svg" alt="Lines of code changed" width="49%"/>
-</p>
-
-<p align="center">
   <img src="metrics.followup.svg" alt="Issues and pull requests status" width="49%"/>
-  <img src="metrics.calendar.svg" alt="Commit calendar across years" width="49%"/>
 </p>
 
 <p align="center">
-  <img src="metrics.achievements.svg" alt="GitHub achievements" width="100%"/>
+  <img src="assets/achievements.svg" alt="GitHub achievements: Pull Shark and Quickdraw" width="49%"/>
+  <img src="metrics.calendar.svg" alt="Commit calendar across years" width="49%"/>
 </p>
 
 <p align="center">

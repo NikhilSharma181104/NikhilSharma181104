@@ -26,7 +26,7 @@ jobs:
           base: ""
           config_display: large
           config_timezone: Asia/Kolkata
-          extras_css: ':root{background:#0b0b0f;border:1px solid #27272a;border-radius:10px} h1,h2,h3{color:#ff4d5a!important} h2 svg,h3 svg{fill:#ff4d5a!important} div,span,section,text{color:#c9c9cf}'
+          extras_css: ':root{background:#0b0b0f;border:1px solid #27272a;border-radius:10px} svg svg,foreignObject svg{background:transparent!important;border:none!important;border-radius:0!important} h1,h2,h3{color:#ff4d5a!important;font-size:15px!important} h2 svg,h3 svg{fill:#ff4d5a!important} div,span,section,text{color:#c9c9cf} .repository .name,.repository .description{width:890px!important} .repository .name{font-size:12.5px!important} .repository .name span:last-child{font-size:10px!important} .repository .description,.repository .infos{font-size:11px!important;line-height:1.35!important}'
           plugin_repositories: yes
           plugin_repositories_featured: ""
           plugin_repositories_starred: 3
@@ -41,7 +41,7 @@ jobs:
           base: ""
           config_display: large
           config_timezone: Asia/Kolkata
-          extras_css: ':root{background:#0b0b0f;border:1px solid #27272a;border-radius:10px} h1,h2,h3{color:#ff4d5a!important} h2 svg,h3 svg{fill:#ff4d5a!important} div,span,section,text{color:#c9c9cf} path[fill="#ebedf0"]{fill:#27272a!important} path[fill="#9be9a8"]{fill:#6b1520!important} path[fill="#40c463"]{fill:#a8141f!important} path[fill="#30a14e"]{fill:#e63946!important} path[fill="#216e39"]{fill:#ffffff!important}'
+          extras_css: ':root{background:#0b0b0f;border:1px solid #27272a;border-radius:10px} svg svg,foreignObject svg{background:transparent!important;border:none!important;border-radius:0!important} svg[viewBox^="0,0 480"]{margin-top:-12px!important} h1,h2,h3{color:#ff4d5a!important} h2 svg,h3 svg{fill:#ff4d5a!important} div,span,section,text{color:#c9c9cf} path[fill="#ebedf0"]{fill:#27272a!important} path[fill="#9be9a8"]{fill:#6b1520!important} path[fill="#40c463"]{fill:#a8141f!important} path[fill="#30a14e"]{fill:#e63946!important} path[fill="#216e39"]{fill:#ffffff!important}'
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
 
@@ -53,26 +53,12 @@ jobs:
           filename: metrics.languages.svg
           base: ""
           config_timezone: Asia/Kolkata
-          extras_css: ':root{background:#0b0b0f;border:1px solid #27272a;border-radius:10px} h1,h2,h3{color:#ff4d5a!important} h2 svg,h3 svg{fill:#ff4d5a!important} div,span,section,text{color:#c9c9cf}'
+          extras_css: ':root{background:#0b0b0f;border:1px solid #27272a;border-radius:10px} svg svg,foreignObject svg{background:transparent!important;border:none!important;border-radius:0!important} h1,h2,h3{color:#ff4d5a!important} h2 svg,h3 svg{fill:#ff4d5a!important} div,span,section,text{color:#c9c9cf}'
           plugin_languages: yes
           plugin_languages_ignored: html, css
           plugin_languages_limit: 6
           plugin_languages_details: percentage
           plugin_languages_colors: "0:#ff4d5a, 1:#ffffff, 2:#b3121f, 3:#a1a1aa, 4:#7a1520, 5:#52525b"
-
-      - name: Lines of code
-        uses: lowlighter/metrics@latest
-        with:
-          token: ${{ secrets.METRICS_TOKEN }}
-          user: ${{ github.repository_owner }}
-          filename: metrics.lines.svg
-          base: ""
-          config_timezone: Asia/Kolkata
-          extras_css: ':root{background:#0b0b0f;border:1px solid #27272a;border-radius:10px} h1,h2,h3{color:#ff4d5a!important} h2 svg,h3 svg{fill:#ff4d5a!important} div,span,section,text{color:#c9c9cf} .added{color:#ffffff!important} .deleted{color:#ff4d5a!important} .diff-box.added{background-color:#ffffff!important} .diff-box.deleted{background-color:#ff4d5a!important}'
-          plugin_lines: yes
-          plugin_lines_sections: repositories
-          plugin_lines_repositories_limit: 5
-          plugin_lines_delay: 5
 
       - name: Follow-up
         uses: lowlighter/metrics@latest
@@ -82,7 +68,7 @@ jobs:
           filename: metrics.followup.svg
           base: ""
           config_timezone: Asia/Kolkata
-          extras_css: ':root{background:#0b0b0f;border:1px solid #27272a;border-radius:10px} h1,h2,h3{color:#ff4d5a!important} h2 svg,h3 svg{fill:#ff4d5a!important} div,span,section,text{color:#c9c9cf}'
+          extras_css: ':root{background:#0b0b0f;border:1px solid #27272a;border-radius:10px} svg svg,foreignObject svg{background:transparent!important;border:none!important;border-radius:0!important} h1,h2,h3{color:#ff4d5a!important} h2 svg,h3 svg{fill:#ff4d5a!important} div,span,section,text{color:#c9c9cf}'
           plugin_followup: yes
           plugin_followup_sections: repositories
 
@@ -94,21 +80,6 @@ jobs:
           filename: metrics.calendar.svg
           base: ""
           config_timezone: Asia/Kolkata
-          extras_css: ':root{background:#0b0b0f;border:1px solid #27272a;border-radius:10px} h1,h2,h3{color:#ff4d5a!important} h2 svg,h3 svg{fill:#ff4d5a!important} div,span,section,text{color:#c9c9cf} rect[fill="#ebedf0"]{fill:#27272a!important} rect[fill="#9be9a8"]{fill:#6b1520!important} rect[fill="#40c463"]{fill:#a8141f!important} rect[fill="#30a14e"]{fill:#e63946!important} rect[fill="#216e39"]{fill:#ffffff!important}'
+          extras_css: ':root{background:#0b0b0f;border:1px solid #27272a;border-radius:10px} svg svg,foreignObject svg{background:transparent!important;border:none!important;border-radius:0!important} h1,h2,h3{color:#ff4d5a!important} h2 svg,h3 svg{fill:#ff4d5a!important} div,span,section,text{color:#c9c9cf} rect[fill="#ebedf0"]{fill:#27272a!important} rect[fill="#9be9a8"]{fill:#6b1520!important} rect[fill="#40c463"]{fill:#a8141f!important} rect[fill="#30a14e"]{fill:#e63946!important} rect[fill="#216e39"]{fill:#ffffff!important}'
           plugin_calendar: yes
           plugin_calendar_limit: 2
-
-      - name: Achievements
-        uses: lowlighter/metrics@latest
-        with:
-          token: ${{ secrets.METRICS_TOKEN }}
-          user: ${{ github.repository_owner }}
-          filename: metrics.achievements.svg
-          base: ""
-          config_display: large
-          config_timezone: Asia/Kolkata
-          extras_css: ':root{background:#0b0b0f;border:1px solid #27272a;border-radius:10px} h1,h2,h3{color:#ff4d5a!important} h2 svg,h3 svg{fill:#ff4d5a!important} div,span,section,text{color:#c9c9cf}'
-          plugin_achievements: yes
-          plugin_achievements_display: compact
-          plugin_achievements_threshold: X
-          plugin_achievements_limit: 6
