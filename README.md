@@ -79,43 +79,35 @@
 
 <p align="center">
   <img src="https://img.shields.io/github/stars/NikhilSharma181104?style=for-the-badge&label=Total%20Stars&color=b3121f&labelColor=0b0b0f" alt="Total stars"/>
+  <img src="https://komarev.com/ghpvc/?username=NikhilSharma181104&label=Profile%20Views&color=111116&style=for-the-badge&labelColor=0b0b0f" alt="Profile views"/>
+  <img src="https://img.shields.io/github/followers/NikhilSharma181104?style=for-the-badge&label=Followers&color=111116&labelColor=0b0b0f" alt="Followers"/>
 </p>
 
-<h3 align="center">Top 3 Most Starred Repositories</h3>
 <p align="center">
   <img src="metrics.repositories.svg" alt="Top 3 most starred repositories with star counts" width="100%"/>
 </p>
 
-<h3 align="center">Activity</h3>
 <p align="center">
   <img src="metrics.isocalendar.svg" alt="Full year contribution calendar" width="100%"/>
 </p>
 
-<table>
-<tr>
-<td width="50%" valign="top"><img src="metrics.languages.svg" alt="Most used languages" width="100%"/></td>
-<td width="50%" valign="top"><img src="metrics.habits.svg" alt="Coding habits" width="100%"/></td>
-</tr>
-</table>
+<p align="center">
+  <img src="metrics.languages.svg" alt="Most used languages" width="49%"/>
+  <img src="metrics.lines.svg" alt="Lines of code changed" width="49%"/>
+</p>
 
-<table>
-<tr>
-<td width="50%" valign="top"><img src="metrics.lines.svg" alt="Lines of code changed" width="100%"/></td>
-<td width="50%" valign="top"><img src="metrics.followup.svg" alt="Issues and pull requests status" width="100%"/></td>
-</tr>
-</table>
+<p align="center">
+  <img src="metrics.followup.svg" alt="Issues and pull requests status" width="49%"/>
+  <img src="metrics.calendar.svg" alt="Commit calendar across years" width="49%"/>
+</p>
 
 <p align="center">
   <img src="metrics.achievements.svg" alt="GitHub achievements" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=NikhilSharma181104&show_icons=true&include_all_commits=true&show=reviews,prs_merged,prs_merged_percentage&bg_color=0b0b0f&border_color=27272a&title_color=ff4d5a&icon_color=ff4d5a&text_color=e4e4e7" alt="GitHub stats" height="195"/>
-  <img src="https://streak-stats.demolab.com?user=NikhilSharma181104&background=0b0b0f&border=27272a&stroke=27272a&ring=ff4d5a&fire=ff4d5a&currStreakNum=ffffff&sideNums=e4e4e7&currStreakLabel=ff4d5a&sideLabels=a1a1aa&dates=71717a" alt="GitHub streak" height="195"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=NikhilSharma181104&bg_color=0b0b0f&color=e4e4e7&line=ff4d5a&point=ffffff&area=true&area_color=7a1520&border_color=27272a&custom_title=31-Day%20Contribution%20Activity" alt="31-day activity graph" width="100%"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=NikhilSharma181104&show_icons=true&include_all_commits=true&show=reviews,prs_merged,prs_merged_percentage&bg_color=0b0b0f&border_color=27272a&title_color=ff4d5a&icon_color=ff4d5a&text_color=e4e4e7" alt="GitHub stats" width="49%"/>
+  <img src="https://streak-stats.demolab.com?user=NikhilSharma181104&background=0b0b0f&border=27272a&stroke=27272a&ring=ff4d5a&fire=ff4d5a&currStreakNum=ffffff&sideNums=e4e4e7&currStreakLabel=ff4d5a&sideLabels=a1a1aa&dates=71717a" alt="GitHub streak" width="49%"/>
 </p>
 
 <h2 align="center">Problem Solving</h2>
