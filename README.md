@@ -84,26 +84,26 @@
 </p>
 
 <p align="center">
-  <img src="metrics.repositories.svg" alt="Top 3 most starred repositories with star counts" width="100%"/>
+  <img src="assets/metrics/repositories.svg" alt="Top 3 most starred repositories with star counts" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="metrics.isocalendar.svg" alt="Full year contribution calendar" width="100%"/>
+  <img src="assets/metrics/isocalendar.svg" alt="Full year contribution calendar" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="metrics.languages.svg" alt="Most used languages" width="49%"/>
-  <img src="metrics.followup.svg" alt="Issues and pull requests status" width="49%"/>
+  <img src="assets/metrics/languages.svg" alt="Most used languages" width="49%"/>
+  <img src="assets/metrics/followup.svg" alt="Issues and pull requests status" width="49%"/>
 </p>
 
 <p align="center">
   <img src="assets/achievements.svg" alt="GitHub achievements: Pull Shark and Quickdraw" width="49%"/>
-  <img src="metrics.calendar.svg" alt="Commit calendar across years" width="49%"/>
+  <img src="assets/metrics/calendar.svg" alt="Commit calendar across years" width="49%"/>
 </p>
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=NikhilSharma181104&show_icons=true&include_all_commits=true&show=reviews,prs_merged,prs_merged_percentage&bg_color=0b0b0f&border_color=27272a&title_color=ff4d5a&icon_color=ff4d5a&text_color=e4e4e7" alt="GitHub stats" width="49%"/>
-  <img src="https://streak-stats.demolab.com?user=NikhilSharma181104&background=0b0b0f&border=27272a&stroke=27272a&ring=ff4d5a&fire=ff4d5a&currStreakNum=ffffff&sideNums=e4e4e7&currStreakLabel=ff4d5a&sideLabels=a1a1aa&dates=71717a" alt="GitHub streak" width="49%"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=NikhilSharma181104&show_icons=true&include_all_commits=true&show=reviews,prs_merged,prs_merged_percentage&card_width=495&bg_color=0b0b0f&border_color=27272a&title_color=ff4d5a&icon_color=ff4d5a&text_color=e4e4e7" alt="GitHub stats" width="49%"/>
+  <img src="https://streak-stats.demolab.com?user=NikhilSharma181104&card_width=495&card_height=228&background=0b0b0f&border=27272a&stroke=27272a&ring=ff4d5a&fire=ff4d5a&currStreakNum=ffffff&sideNums=e4e4e7&currStreakLabel=ff4d5a&sideLabels=a1a1aa&dates=71717a" alt="GitHub streak" width="49%"/>
 </p>
 
 <h2 align="center">Problem Solving</h2>

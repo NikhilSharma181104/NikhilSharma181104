@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="168" viewBox="0 0 480 168" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="202" viewBox="0 0 480 202" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
   <defs>
     <linearGradient id="sharkBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#1b3a6b"/>
@@ -9,7 +9,7 @@
       <stop offset="100%" stop-color="#2b1b06"/>
     </linearGradient>
   </defs>
-  <rect x="0.5" y="0.5" width="479" height="167" rx="10" fill="#0b0b0f" stroke="#27272a" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="479" height="201" rx="10" fill="#0b0b0f" stroke="#27272a" stroke-width="1"/>
   <g transform="translate(14,15)">
     <svg viewBox="0 0 16 16" width="16" height="16" fill="#ff4d5a">
       <path fill-rule="evenodd" d="M3.217 6.962A3.75 3.75 0 010 3.25v-.5C0 1.784.784 1 1.75 1h1.356c.228-.585.796-1 1.462-1h6.864a1.57 1.57 0 011.462 1h1.356c.966 0 1.75.784 1.75 1.75v.5a3.75 3.75 0 01-3.217 3.712 5.014 5.014 0 01-2.771 3.117l.144 1.446c.005.05.03.12.114.204.086.087.217.17.373.227.283.103.618.274.89.568.285.31.467.723.467 1.226v.75h1.25a.75.75 0 110 1.5H2.75a.75.75 0 010-1.5H4v-.75c0-.503.182-.916.468-1.226.27-.294.606-.465.889-.568a1.03 1.03 0 00.373-.227c.085-.085.11-.154.114-.204l.144-1.446a5.014 5.014 0 01-2.77-3.117zM3.106 2.5H1.75a.25.25 0 00-.25.25v.5c0 .938.587 1.74 1.416 2.055a5.037 5.037 0 01-.032-.555V2.75c0-.086.008-.17.022-.25zm9.788 0c.014.08.022.164.022.25v2c0 .187-.011.372-.032.555A2.251 2.251 0 0014.5 3.25v-.5a.25.25 0 00-.25-.25h-1.356zM8 10a3.5 3.5 0 003.5-3.5v-5a.07.07 0 00-.068-.07H4.568a.07.07 0 00-.068.07v5A3.5 3.5 0 008 10z"/>
@@ -18,25 +18,25 @@
   </g>
 
   <g transform="translate(18,52)">
-    <rect x="0" y="0" width="214" height="96" rx="8" fill="#111116" stroke="#27272a" stroke-width="1"/>
-    <circle cx="38" cy="48" r="24" fill="url(#sharkBg)" stroke="#3b82f6" stroke-width="1.5"/>
-    <path d="M25 52c2-9 10-16 18-16 4 0 7 2 9 5l-5 2c1 4-2 9-6 11-6 3-13 2-16-2z" fill="#60a5fa"/>
-    <path d="M37 36l4-7 2 7z" fill="#93c5fd"/>
-    <circle cx="43" cy="44" r="2" fill="#0b0b0f"/>
-    <rect x="29" y="50" width="12" height="7" rx="1.5" fill="#ffffff" opacity="0.9"/>
-    <text x="74" y="38" font-size="14" font-weight="600" fill="#ffffff">Pull Shark</text>
-    <text x="74" y="57" font-size="11.5" fill="#a1a1aa">Merged pull requests</text>
-    <rect x="74" y="67" width="62" height="18" rx="9" fill="#1a1a22" stroke="#27272a"/>
-    <text x="105" y="79" font-size="10.5" font-weight="600" fill="#e4e4e7" text-anchor="middle">Unlocked</text>
+    <rect x="0" y="0" width="214" height="130" rx="8" fill="#111116" stroke="#27272a" stroke-width="1"/>
+    <circle cx="38" cy="65" r="25" fill="url(#sharkBg)" stroke="#3b82f6" stroke-width="1.5"/>
+    <path d="M24 69c2-9 10-16 18-16 4 0 7 2 9 5l-5 2c1 4-2 9-6 11-6 3-13 2-16-2z" fill="#60a5fa"/>
+    <path d="M36 53l4-7 2 7z" fill="#93c5fd"/>
+    <circle cx="42" cy="61" r="2" fill="#0b0b0f"/>
+    <rect x="28" y="67" width="12" height="7" rx="1.5" fill="#ffffff" opacity="0.9"/>
+    <text x="74" y="48" font-size="14.5" font-weight="600" fill="#ffffff">Pull Shark</text>
+    <text x="74" y="67" font-size="11.5" fill="#a1a1aa">Merged pull requests</text>
+    <rect x="74" y="82" width="64" height="20" rx="10" fill="#1a1a22" stroke="#27272a"/>
+    <text x="106" y="95.5" font-size="10.5" font-weight="600" fill="#e4e4e7" text-anchor="middle">Unlocked</text>
   </g>
 
   <g transform="translate(248,52)">
-    <rect x="0" y="0" width="214" height="96" rx="8" fill="#111116" stroke="#27272a" stroke-width="1"/>
-    <circle cx="38" cy="48" r="24" fill="url(#quickBg)" stroke="#f59e0b" stroke-width="1.5"/>
-    <path d="M40 31l-11 18h9l-3 16 14-20h-9l4-14z" fill="#fbbf24"/>
-    <text x="74" y="38" font-size="14" font-weight="600" fill="#ffffff">Quickdraw</text>
-    <text x="74" y="57" font-size="11.5" fill="#a1a1aa">Closed within 5 min</text>
-    <rect x="74" y="67" width="62" height="18" rx="9" fill="#1a1a22" stroke="#27272a"/>
-    <text x="105" y="79" font-size="10.5" font-weight="600" fill="#ff4d5a" text-anchor="middle">Unlocked</text>
+    <rect x="0" y="0" width="214" height="130" rx="8" fill="#111116" stroke="#27272a" stroke-width="1"/>
+    <circle cx="38" cy="65" r="25" fill="url(#quickBg)" stroke="#f59e0b" stroke-width="1.5"/>
+    <path d="M40 48l-11 18h9l-3 16 14-20h-9l4-14z" fill="#fbbf24"/>
+    <text x="74" y="48" font-size="14.5" font-weight="600" fill="#ffffff">Quickdraw</text>
+    <text x="74" y="67" font-size="11.5" fill="#a1a1aa">Closed within 5 min</text>
+    <rect x="74" y="82" width="64" height="20" rx="10" fill="#1a1a22" stroke="#27272a"/>
+    <text x="106" y="95.5" font-size="10.5" font-weight="600" fill="#ff4d5a" text-anchor="middle">Unlocked</text>
   </g>
 </svg>
